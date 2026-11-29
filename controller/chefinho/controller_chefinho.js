@@ -154,8 +154,13 @@ const avaliarComunidade = async function (comunidade, motivo, detalhe) {
 
         let retorno = await resposta.json()
 
+        if (!retorno.success) {
+            console.error('Chefinho recusou a moderação de comunidade:', retorno.message, retorno.error)
+        }
+
         return retorno.success ? retorno.response_ia.apagar : null
     } catch (error) {
+        console.error('Falha ao consultar a moderação de comunidade no Chefinho:', error.message)
         return null
     }
 }
@@ -174,8 +179,13 @@ const avaliarDenuncia = async function (tipo, corpo) {
 
         let retorno = await resposta.json()
 
+        if (!retorno.success) {
+            console.error(`Chefinho recusou a moderação de ${tipo}:`, retorno.message, retorno.error)
+        }
+
         return retorno.success ? retorno.response_ia.apagar : null
     } catch (error) {
+        console.error(`Falha ao consultar a moderação de ${tipo} no Chefinho:`, error.message)
         return null
     }
 }

@@ -2,6 +2,7 @@ const configMessages = require('../modulo/configMessages')
 
 const comunidadeUsuarioDAO = require('../../model/DAO/comunidade_usuario/comunidade_usuario')
 const comunidadeReceitaDAO = require('../../model/DAO/comunidade_receita/comunidade_receita.js')
+const usuarioDAO = require('../../model/DAO/usuario/usuario.js')
 
 const inserirNovaComunidadeUsuario = async function (idUser, idComunidade, ehCriador = false) {
     let customMessage = JSON.parse(JSON.stringify(configMessages))
@@ -118,6 +119,11 @@ const buscarUsuariosPorComunidade = async function (idComunidade) {
             if (result) {
                 if (result == false) {
                     return customMessage.ERROR_INTERNAL_SERVER_MODEL
+                }
+
+                for (let usuario of result) {
+                    let resultReceitas = await usuarioDAO.selectQtdReceitasUsuario(usuario.id)
+                    usuario.quantidade_receitas = resultReceitas ? Number(resultReceitas.qtd_receitas) : 0
                 }
 
                 customMessage.DEFAULT_MESSAGE.status = customMessage.SUCCESS_RESPONSE.status

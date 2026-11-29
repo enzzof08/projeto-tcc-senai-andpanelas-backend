@@ -82,9 +82,6 @@ const validarDados = async function(denuncia){
     }else if(denuncia.motivo == undefined || denuncia.motivo == ''|| denuncia.motivo == null){
         customMessage.ERROR_BAD_REQUEST.field = '[MOTIVO] INVALIDO'
         return customMessage.ERROR_BAD_REQUEST
-    }else if(denuncia.detalhe || denuncia.detalhe == ''|| denuncia.detalhe == null){
-        customMessage.ERROR_BAD_REQUEST.field = '[DETALHE] INVALIDO'
-        return customMessage.ERROR_BAD_REQUEST
     }else if(denuncia.id_usuario == undefined || isNaN(denuncia.id_usuario) || denuncia.id_usuario.length > 5){
         customMessage.ERROR_BAD_REQUEST.field = '[ID_USUARIO] INVALIDO'
         return customMessage.ERROR_BAD_REQUEST
@@ -144,7 +141,7 @@ const inserirDenunciaComunidade = async function (idComunidade, dados, contentTy
 }
 
 const FOTO_BLOQUEADA = 'https://i.pinimg.com/originals/a9/c1/03/a9c10358112c550006d0db9b0f48d301.jpg'
-const BANNER_BLOQUEADO = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1PUaUb0c3ErJOjlNJd3XPKFynVrpxvjXw9uaHjKZEuA&s=10'
+const BANNER_BLOQUEADO = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScxJyBoZWlnaHQ9JzEnPjxyZWN0IHdpZHRoPScxJyBoZWlnaHQ9JzEnIGZpbGw9JyM0YTRhNGEnLz48L3N2Zz4='
 
 const montarDenuncia = function (dados, idUsuarioDenunciante) {
     const entrada = dados && typeof dados == 'object' ? dados : {}
@@ -244,6 +241,8 @@ const inserirDenunciaUsuario = async function (idUsuarioDenunciado, dados, conte
 
         if (bloqueado) {
             await denunciaDAO.atualizarUsuario(idUsuarioDenunciadoNumerico, {
+                nome: 'Usuário bloqueado',
+                descricao: '',
                 email: `bloqueado${idUsuarioDenunciadoNumerico}@entrepanelas.invalid`,
                 senha: await bcrypt.hash(crypto.randomUUID(), 10),
                 foto_perfil: FOTO_BLOQUEADA,

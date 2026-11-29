@@ -20,6 +20,64 @@ const controllerReceitaCategoria = require('../receita/controller_receita_catego
 
 const receitaDAO = require('../../model/DAO/receita/receita.js')
 
+const normalizarNomeIngrediente = function (nome) {
+    return String(nome || '')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, ' ')
+        .split(' ')
+        .map(palavra => palavra.length > 3 && palavra.endsWith('s') ? palavra.slice(0, -1) : palavra)
+        .join(' ')
+}
+
+const ingredienteCorresponde = function (nomeGeladeira, nomeReceita) {
+    const geladeira = normalizarNomeIngrediente(nomeGeladeira)
+    const receita = normalizarNomeIngrediente(nomeReceita)
+
+    if (!geladeira || !receita) return false
+    if (geladeira === receita) return true
+    if (geladeira.includes(' ')) return false
+
+    const palavras = receita.split(' ')
+    if (palavras[palavras.length - 1] === geladeira) return true
+
+    return !receita.includes(' de ') && palavras[0] === geladeira
+}
+
+const calcularCompatibilidade = function (nomesReceita, ingredientesGeladeira) {
+    const vistos = new Set()
+    const nomesUnicos = nomesReceita.filter(nome => {
+        const chave = normalizarNomeIngrediente(nome)
+        if (!chave || vistos.has(chave)) return false
+        vistos.add(chave)
+        return true
+    })
+
+    if (nomesUnicos.length == 0) return 0
+
+    const encontrados = nomesUnicos.filter(nomeReceita =>
+        ingredientesGeladeira.some(item => ingredienteCorresponde(item.nome_ingrediente, nomeReceita))
+    ).length
+
+    return Math.round((encontrados / nomesUnicos.length) * 100)
+}
+
+const agruparReceitasComIngredientes = function (linhas) {
+    const mapa = new Map()
+
+    for (const linha of linhas) {
+        if (!mapa.has(linha.id)) {
+            const { nome_ingrediente_receita, ...receita } = linha
+            mapa.set(linha.id, { ...receita, nomesIngredientes: [] })
+        }
+        mapa.get(linha.id).nomesIngredientes.push(linha.nome_ingrediente_receita)
+    }
+
+    return [...mapa.values()]
+}
+
 
 const inserirNovaGeladeiraIngrediente = async function (geladeiraIngrediente, contentType) {
 
@@ -239,10 +297,18 @@ const buscarGeladeiraUsuarioReceitas = async function (idUsuario) {
 
                 if (ingredientes.length > 0) {
 
-                    let result = await receitaDAO.selectReceitasPorIngredientesGeladeira(ingredientes)
+                    let linhasReceitas = await receitaDAO.selectReceitasComIngredientes()
 
-                    if (result) {
-                        for (receita of result) {
+                    if (linhasReceitas) {
+                        let result = agruparReceitasComIngredientes(linhasReceitas)
+                            .map(receita => {
+                                const compatibilidade = calcularCompatibilidade(receita.nomesIngredientes, ingredientes)
+                                delete receita.nomesIngredientes
+                                return { ...receita, compatibilidade }
+                            })
+                            .filter(receita => receita.compatibilidade > 0)
+
+                        for (let receita of result) {
 
                             let resultUsuario = await controllerUsuario.buscarUsuario(receita.id_usuario)
                             if (resultUsuario) {
@@ -274,43 +340,10 @@ const buscarGeladeiraUsuarioReceitas = async function (idUsuario) {
                             } else
                                 return resultPorcao
 
-                            let resultIngredientes = await controllerIngrediente.listarIngredientesPorReceita(receita.id)
-                            if (resultIngredientes) {
-
-                                let ingredientesReceita = resultIngredientes.response.ingrediente
-                                console.log(ingredientesReceita)
-
-                                let quantidadeEncontrada = 0
-
-                                for (const itemIngrediente of ingredientesReceita) {
-
-                                    if (ingredientes.some(item =>
-                                        item.nome_ingrediente.toLowerCase() === itemIngrediente.nome.toLowerCase()
-                                    )) {
-                                        quantidadeEncontrada++
-                                    }
-                                }
-
-                                if (ingredientesReceita.length > 0) {
-
-                                    //Retornar o valor da compatibilidade (em numero inteiro)
-                                    receita.compatibilidade = Math.round(
-                                        ((quantidadeEncontrada / ingredientesReceita.length) * 100)
-                                    )
-
-                                } else {
-
-                                    receita.compatibilidade = 0
-                                }
-
-                            } else {
-                                return resultIngredientes
-                            }
-
                         }
 
-                        // Ordenar as receitas de acordo com a compatibilidade
-                        result.sort((a, b) => b.compatibilidade - a.compatibilidade)
+                        // Ordenar as receitas por compatibilidade e, em empate, pelo id
+                        result.sort((a, b) => (b.compatibilidade - a.compatibilidade) || (a.id - b.id))
 
 
                         customMessage.DEFAULT_MESSAGE.status = customMessage.SUCCESS_RESPONSE.status

@@ -135,6 +135,31 @@ const selectReceitasPorIngredientes = async function (ingredientes) {
     }
 }
 
+const selectReceitasComIngredientes = async function () {
+    try {
+
+        let sql = `
+        SELECT tbl_receita.*, tbl_ingrediente.nome AS nome_ingrediente_receita
+        FROM tbl_receita
+        INNER JOIN tbl_ingrediente
+            ON tbl_receita.id = tbl_ingrediente.id_receita
+        ORDER BY tbl_receita.id, tbl_ingrediente.id;
+        `
+
+        let result = await knexConection.raw(sql)
+
+        if (Array.isArray(result) && Array.isArray(result[0])) {
+            return result[0]
+        } else {
+            return false
+        }
+
+    } catch (error) {
+        console.log(error)
+        return false
+    }
+}
+
 const selectReceitasPorIngredientesGeladeira = async function (ingredientes) {
     try {
 
@@ -362,6 +387,7 @@ const selectReceitasMaisCurtidasSemana = async function(){
 }
 
 module.exports = {
+    selectReceitasComIngredientes,
     insertReceita,
     selectALLReceita,
     selectReceitaByID,

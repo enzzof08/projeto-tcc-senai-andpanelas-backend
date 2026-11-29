@@ -11,6 +11,7 @@ const controllerReceita = require('../controller/receita/controller_receita.js')
 const controllerCurtida = require('../controller/curtida/controller_curtida.js')
 const controllerSalvo = require('../controller/salvar/controller_salvar.js')
 const controllerComentario = require('../controller/comentario/controller_comentario.js')
+const controllerChefinho = require('../controller/chefinho/controller_chefinho.js')
 
 
 
@@ -112,7 +113,7 @@ router.get('/populares/semana', async function (request, response) {
 })
 
 router.delete('/:id', auth.verifyToken, async function (request, response) {
-    let idUsuario = request_usuario
+    let idUsuario = request.id_usuario
     let id = request.params.id
 
     let result = await controllerReceita.excluirReceita(id, idUsuario)

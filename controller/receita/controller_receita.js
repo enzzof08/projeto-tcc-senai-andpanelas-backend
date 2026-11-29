@@ -350,11 +350,21 @@ const listarReceitas = async function (idUsuario) {
     }
 }
 
-const atualizarReceita = async function (dados, id, contentType) {
+const atualizarReceita = async function (dados, id, contentType, idUsuario) {
     let customMessage = JSON.parse(JSON.stringify(configMessages))
 
     try {
         if (String(contentType).toUpperCase().includes('APPLICATION/JSON')) {
+
+            let receitaDB = await receitaDAO.selectReceitaByID(id)
+
+            if (!receitaDB || receitaDB.length == 0) {
+                return customMessage.ERROR_NOT_FOUND
+            }
+
+            if (Number(receitaDB[0].id_usuario) != Number(idUsuario)) {
+                return customMessage.ERROR_FORBIDDEN
+            }
 
             let receitaBusca = await buscarReceita(id)
 
@@ -1594,10 +1604,20 @@ const buscarReceitasMaisCurtidasSemana = async function () {
 }
 
 
-const excluirReceita = async function (id) {
+const excluirReceita = async function (id, idUsuario) {
     let customMessage = JSON.parse(JSON.stringify(configMessages))
 
     try {
+        let receitaDB = await receitaDAO.selectReceitaByID(id)
+
+        if (!receitaDB || receitaDB.length == 0) {
+            return customMessage.ERROR_NOT_FOUND
+        }
+
+        if (Number(receitaDB[0].id_usuario) != Number(idUsuario)) {
+            return customMessage.ERROR_FORBIDDEN
+        }
+
         let resultBuscarReceita = await buscarReceita(id)
 
         if (resultBuscarReceita.status) {
