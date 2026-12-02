@@ -71,12 +71,17 @@ const selectIngredientesListaCompra = async function (idUsuario, idReceita, stat
             tbl_ingrediente.id AS id_ingrediente,
             tbl_ingrediente.nome,
             tbl_ingrediente.quantidade,
+            tbl_ingrediente.id_unidade_medida,
+            tbl_unidade_medida.unidade AS unidade_medida,
             tbl_lista_compra.id_status,
             tbl_status.status
         FROM tbl_lista_compra
 
         INNER JOIN tbl_ingrediente
             ON tbl_lista_compra.id_ingrediente = tbl_ingrediente.id
+
+        INNER JOIN tbl_unidade_medida
+            ON tbl_ingrediente.id_unidade_medida = tbl_unidade_medida.id
 
         INNER JOIN tbl_status
             ON tbl_lista_compra.id_status = tbl_status.id

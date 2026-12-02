@@ -2309,6 +2309,348 @@ INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (4, @rec_ep_
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_099, 4), (@rec_ep_099, 2);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_12, @rec_ep_099);
 
+
+-- ============================================================================
+-- NOVAS RECEITAS PARA COBRIR AS CATEGORIAS E UNIDADES DE MEDIDA ADICIONADAS
+-- Categorias: 9=Bolos e tortas, 10=Salgados, 11=Molho, 12=Pães,
+-- 13=Fitness, 14=Vegetarianas, 15=Veganas, 16=Petiscos, 17=Bebida.
+-- Unidades novas: 6=xícara, 7=colher de sopa, 8=colher de chá, 9=fatia.
+-- São 18 receitas, duas para cada uma das nove categorias novas.
+-- ============================================================================
+
+-- CATEGORIA 9: BOLOS E TORTAS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Bolo de cenoura com cobertura', 'Bolo de cenoura fofinho com cobertura simples de chocolate, ideal para o café da tarde.', '00:50:00', 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1200', NULL, 1, 1, 8, @usr_ep_15);
+SET @rec_ep_100 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Farinha de trigo', '2', @rec_ep_100, 6),
+('Açúcar', '1', @rec_ep_100, 6),
+('Cenoura', '3', @rec_ep_100, 5),
+('Ovo', '3', @rec_ep_100, 5),
+('Óleo', '1/2', @rec_ep_100, 6),
+('Chocolate em pó', '3', @rec_ep_100, 7),
+('Leite', '3', @rec_ep_100, 7);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Bata no liquidificador as cenouras, os ovos e o óleo até formar uma mistura uniforme.', 1, @rec_ep_100),
+('Transfira para uma tigela, acrescente o açúcar e a farinha e misture até incorporar.', 2, @rec_ep_100),
+('Adicione o fermento e misture delicadamente. Coloque em forma untada.', 3, @rec_ep_100),
+('Asse a 180 graus por cerca de 35 minutos. Para a cobertura, aqueça o chocolate em pó com o leite e espalhe sobre o bolo.', 4, @rec_ep_100);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (9, @rec_ep_100);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_100, 3), (@rec_ep_100, 4), (@rec_ep_100, 17);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_23, @rec_ep_100);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Torta simples de maçã', 'Torta caseira de maçã com uma camada crocante e aroma de canela.', '00:55:00', 'https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=1200', NULL, 2, 2, 6, @usr_ep_03);
+SET @rec_ep_101 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Maçã', '4', @rec_ep_101, 5),
+('Farinha de trigo', '1', @rec_ep_101, 6),
+('Aveia', '1/2', @rec_ep_101, 6),
+('Manteiga', '3', @rec_ep_101, 7),
+('Açúcar', '2', @rec_ep_101, 7),
+('Canela em pó', '1', @rec_ep_101, 8),
+('Ovo', '1', @rec_ep_101, 5);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Corte as maçãs em fatias finas e misture com a canela e uma colher de açúcar.', 1, @rec_ep_101),
+('Misture a farinha, a aveia, a manteiga, o ovo e o restante do açúcar até formar uma massa.', 2, @rec_ep_101),
+('Forre uma forma com a massa, distribua as maçãs e asse a 180 graus por cerca de 35 minutos.', 3, @rec_ep_101);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (9, @rec_ep_101);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_101, 4), (@rec_ep_101, 19), (@rec_ep_101, 3);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_28, @rec_ep_101);
+
+-- CATEGORIA 10: SALGADOS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Empadinha cremosa de frango', 'Empadinhas assadas com massa leve e recheio cremoso de frango desfiado.', '00:55:00', 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200', NULL, 2, 2, 8, @usr_ep_13);
+SET @rec_ep_102 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Farinha de trigo', '2', @rec_ep_102, 6),
+('Manteiga', '4', @rec_ep_102, 7),
+('Frango desfiado', '1', @rec_ep_102, 6),
+('Requeijão', '2', @rec_ep_102, 7),
+('Ovo', '1', @rec_ep_102, 5),
+('Cebola', '1', @rec_ep_102, 5),
+('Sal', '3', @rec_ep_102, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Misture a farinha com a manteiga e o ovo até formar uma massa homogênea. Reserve.', 1, @rec_ep_102),
+('Refogue a cebola, junte o frango desfiado e misture o requeijão até formar um recheio cremoso.', 2, @rec_ep_102),
+('Forre forminhas com a massa, coloque o recheio e cubra com uma pequena porção de massa.', 3, @rec_ep_102),
+('Asse em forno preaquecido a 180 graus até as empadinhas ficarem douradas.', 4, @rec_ep_102);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (10, @rec_ep_102);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_102, 5), (@rec_ep_102, 8), (@rec_ep_102, 17);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_12, @rec_ep_102);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Bolinho assado de queijo', 'Bolinho de queijo fácil de preparar e assado no forno, ótimo para servir como lanche.', '00:30:00', 'https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=1200', NULL, 1, 1, 6, @usr_ep_07);
+SET @rec_ep_103 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Queijo muçarela ralado', '1', @rec_ep_103, 6),
+('Farinha de trigo', '1/2', @rec_ep_103, 6),
+('Ovo', '1', @rec_ep_103, 5),
+('Leite', '3', @rec_ep_103, 7),
+('Orégano', '1', @rec_ep_103, 8),
+('Fermento químico', '5', @rec_ep_103, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Misture o queijo, a farinha, o ovo e o leite em uma tigela.', 1, @rec_ep_103),
+('Acrescente o orégano e o fermento e misture até obter uma massa moldável.', 2, @rec_ep_103),
+('Modele bolinhas, distribua em uma assadeira e asse a 180 graus até dourar.', 3, @rec_ep_103);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (10, @rec_ep_103);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_103, 5), (@rec_ep_103, 3), (@rec_ep_103, 16);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_28, @rec_ep_103);
+
+-- CATEGORIA 11: MOLHO
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Molho pesto de manjericão', 'Molho pesto aromático feito com manjericão, azeite e queijo, ideal para massas e sanduíches.', '00:15:00', 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1200', NULL, 2, 1, 4, @usr_ep_02);
+SET @rec_ep_104 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Manjericão', '1', @rec_ep_104, 6),
+('Azeite de oliva', '4', @rec_ep_104, 7),
+('Queijo parmesão ralado', '1/2', @rec_ep_104, 6),
+('Castanha-de-caju', '2', @rec_ep_104, 7),
+('Alho', '1', @rec_ep_104, 5),
+('Sal', '2', @rec_ep_104, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Lave e seque bem as folhas de manjericão.', 1, @rec_ep_104),
+('Coloque o manjericão, o alho, a castanha e o parmesão em um processador.', 2, @rec_ep_104),
+('Adicione o azeite aos poucos e processe até obter um molho cremoso. Ajuste o sal.', 3, @rec_ep_104);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (11, @rec_ep_104);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_104, 10), (@rec_ep_104, 24), (@rec_ep_104, 3);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_19, @rec_ep_104);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Molho de iogurte com ervas', 'Molho fresco e rápido de iogurte com limão e ervas, perfeito para saladas e sanduíches.', '00:10:00', 'https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=1200', NULL, 1, 1, 4, @usr_ep_05);
+SET @rec_ep_105 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Iogurte natural', '1', @rec_ep_105, 6),
+('Suco de limão', '1', @rec_ep_105, 7),
+('Mostarda', '1', @rec_ep_105, 8),
+('Salsinha', '2', @rec_ep_105, 7),
+('Azeite de oliva', '1', @rec_ep_105, 7),
+('Sal', '2', @rec_ep_105, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Coloque o iogurte em uma tigela e misture com o suco de limão.', 1, @rec_ep_105),
+('Acrescente a mostarda, a salsinha e o azeite.', 2, @rec_ep_105),
+('Tempere com sal, misture bem e mantenha refrigerado até servir.', 3, @rec_ep_105);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (11, @rec_ep_105);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_105, 3), (@rec_ep_105, 10), (@rec_ep_105, 12);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_25, @rec_ep_105);
+
+-- CATEGORIA 12: PÃES
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Pão de frigideira rápido', 'Pão individual de frigideira, feito com poucos ingredientes e pronto em poucos minutos.', '00:15:00', 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200', NULL, 1, 1, 2, @usr_ep_21);
+SET @rec_ep_106 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Farinha de trigo', '1', @rec_ep_106, 6),
+('Iogurte natural', '3', @rec_ep_106, 7),
+('Fermento químico', '1', @rec_ep_106, 8),
+('Ovo', '1', @rec_ep_106, 5),
+('Sal', '2', @rec_ep_106, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Misture a farinha, o iogurte, o ovo e o sal até formar uma massa macia.', 1, @rec_ep_106),
+('Acrescente o fermento e misture delicadamente.', 2, @rec_ep_106),
+('Abra a massa em formato de disco e cozinhe em frigideira antiaderente, em fogo baixo, dos dois lados.', 3, @rec_ep_106);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (12, @rec_ep_106);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_106, 2), (@rec_ep_106, 3), (@rec_ep_106, 16);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_07, @rec_ep_106);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Pão caseiro de preparo rápido', 'Pão caseiro macio, com ingredientes simples e preparo acessível para acompanhar as refeições.', '01:30:00', 'https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=1200', NULL, 1, 2, 8, @usr_ep_07);
+SET @rec_ep_107 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Farinha de trigo', '3', @rec_ep_107, 6),
+('Água morna', '1', @rec_ep_107, 6),
+('Óleo', '2', @rec_ep_107, 7),
+('Fermento biológico seco', '1', @rec_ep_107, 8),
+('Açúcar', '1', @rec_ep_107, 7),
+('Sal', '8', @rec_ep_107, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Misture a água morna, o fermento e o açúcar. Aguarde alguns minutos.', 1, @rec_ep_107),
+('Acrescente o óleo, o sal e a farinha aos poucos, misturando até formar uma massa.', 2, @rec_ep_107),
+('Sove até ficar lisa, cubra e deixe crescer até dobrar de volume.', 3, @rec_ep_107),
+('Modele o pão e asse em forno preaquecido a 180 graus até dourar.', 4, @rec_ep_107);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (12, @rec_ep_107);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_107, 1), (@rec_ep_107, 3), (@rec_ep_107, 17);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_07, @rec_ep_107);
+
+-- CATEGORIA 13: FITNESS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Panqueca proteica de banana', 'Panqueca simples com banana, ovos e aveia, uma opção prática para o café da manhã ou lanche.', '00:15:00', 'https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1200', NULL, 1, 1, 2, @usr_ep_19);
+SET @rec_ep_108 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Banana', '1', @rec_ep_108, 5),
+('Ovo', '2', @rec_ep_108, 5),
+('Aveia', '1/2', @rec_ep_108, 6),
+('Iogurte natural', '2', @rec_ep_108, 7),
+('Canela em pó', '1', @rec_ep_108, 8);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Amasse a banana e misture com os ovos e a aveia.', 1, @rec_ep_108),
+('Acrescente a canela e misture até formar uma massa uniforme.', 2, @rec_ep_108),
+('Cozinhe pequenas porções em frigideira antiaderente dos dois lados e sirva com iogurte.', 3, @rec_ep_108);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (13, @rec_ep_108);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_108, 2), (@rec_ep_108, 13), (@rec_ep_108, 15), (@rec_ep_108, 12);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_22, @rec_ep_108);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Muffin de ovos com legumes', 'Muffins assados de ovos com espinafre e tomate, fáceis de porcionar e levar na rotina.', '00:30:00', 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=1200', NULL, 2, 1, 4, @usr_ep_05);
+SET @rec_ep_109 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Ovo', '4', @rec_ep_109, 5),
+('Espinafre', '1/2', @rec_ep_109, 6),
+('Tomate', '1', @rec_ep_109, 5),
+('Queijo muçarela', '2', @rec_ep_109, 9),
+('Leite', '2', @rec_ep_109, 7),
+('Sal', '2', @rec_ep_109, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Bata os ovos com o leite e o sal.', 1, @rec_ep_109),
+('Misture o espinafre picado e o tomate em cubos.', 2, @rec_ep_109),
+('Distribua em formas pequenas, coloque o queijo e asse a 180 graus até firmar.', 3, @rec_ep_109);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (13, @rec_ep_109);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_109, 12), (@rec_ep_109, 13), (@rec_ep_109, 15);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_22, @rec_ep_109);
+
+-- CATEGORIA 14: VEGETARIANAS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Quibe vegetariano de abóbora', 'Quibe assado de abóbora com trigo e hortelã, uma alternativa sem carne para o almoço ou jantar.', '00:55:00', 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200', NULL, 1, 2, 6, @usr_ep_11);
+SET @rec_ep_110 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Abóbora cozida', '2', @rec_ep_110, 6),
+('Trigo para quibe', '1', @rec_ep_110, 6),
+('Cebola', '1', @rec_ep_110, 5),
+('Azeite de oliva', '2', @rec_ep_110, 7),
+('Hortelã', '1', @rec_ep_110, 7),
+('Sal', '4', @rec_ep_110, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Hidrate o trigo para quibe em água e escorra bem.', 1, @rec_ep_110),
+('Amasse a abóbora e misture com o trigo, a cebola picada, a hortelã e o azeite.', 2, @rec_ep_110),
+('Tempere com sal, espalhe em um refratário untado e asse a 200 graus até dourar.', 3, @rec_ep_110);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (14, @rec_ep_110);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_110, 10), (@rec_ep_110, 12), (@rec_ep_110, 23);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_17, @rec_ep_110);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Risoto vegetariano de cogumelos', 'Risoto cremoso preparado com cogumelos e caldo de legumes, sem ingredientes de origem animal na base do preparo.', '00:40:00', 'https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=1200', NULL, 2, 2, 4, @usr_ep_11);
+SET @rec_ep_111 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Arroz arbóreo', '1', @rec_ep_111, 6),
+('Cogumelo', '1', @rec_ep_111, 6),
+('Caldo de legumes', '3', @rec_ep_111, 6),
+('Cebola', '1', @rec_ep_111, 5),
+('Azeite de oliva', '1', @rec_ep_111, 7),
+('Sal', '3', @rec_ep_111, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Aqueça o caldo de legumes e mantenha-o quente em uma panela separada.', 1, @rec_ep_111),
+('Refogue a cebola no azeite, acrescente os cogumelos e depois o arroz arbóreo.', 2, @rec_ep_111),
+('Adicione o caldo aos poucos, mexendo até o arroz ficar macio e cremoso. Ajuste o sal.', 3, @rec_ep_111);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (14, @rec_ep_111);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_111, 10), (@rec_ep_111, 12), (@rec_ep_111, 24);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_17, @rec_ep_111);
+
+-- CATEGORIA 15: VEGANAS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Hambúrguer vegano de lentilha', 'Hambúrguer vegetal de lentilha e aveia, temperado e preparado na frigideira.', '00:35:00', 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200', NULL, 1, 1, 4, @usr_ep_11);
+SET @rec_ep_112 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Lentilha cozida', '1', @rec_ep_112, 6),
+('Aveia', '1/2', @rec_ep_112, 6),
+('Cebola', '1/2', @rec_ep_112, 5),
+('Azeite de oliva', '1', @rec_ep_112, 7),
+('Cominho em pó', '1', @rec_ep_112, 8),
+('Sal', '3', @rec_ep_112, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Amasse a lentilha cozida com um garfo, deixando alguns grãos inteiros.', 1, @rec_ep_112),
+('Misture a aveia, a cebola picada, o cominho e o sal até conseguir modelar.', 2, @rec_ep_112),
+('Modele os hambúrgueres e doure em frigideira com azeite dos dois lados.', 3, @rec_ep_112);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (15, @rec_ep_112);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_112, 11), (@rec_ep_112, 12), (@rec_ep_112, 16);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_17, @rec_ep_112);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Creme vegano de abóbora', 'Sopa cremosa de abóbora com leite de coco e gengibre, sem ingredientes de origem animal.', '00:35:00', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1200', NULL, 1, 1, 4, @usr_ep_01);
+SET @rec_ep_113 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Abóbora', '3', @rec_ep_113, 6),
+('Leite de coco', '1', @rec_ep_113, 6),
+('Cebola', '1', @rec_ep_113, 5),
+('Gengibre ralado', '1', @rec_ep_113, 8),
+('Azeite de oliva', '1', @rec_ep_113, 7),
+('Sal', '3', @rec_ep_113, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Refogue a cebola no azeite e acrescente a abóbora em cubos.', 1, @rec_ep_113),
+('Cubra com água e cozinhe até a abóbora ficar macia.', 2, @rec_ep_113),
+('Bata até formar um creme, volte à panela, acrescente o leite de coco e o gengibre e aqueça.', 3, @rec_ep_113);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (15, @rec_ep_113);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_113, 11), (@rec_ep_113, 12), (@rec_ep_113, 3);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_17, @rec_ep_113);
+
+-- CATEGORIA 16: PETISCOS
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Batata rústica na air fryer', 'Batatas rústicas temperadas com páprica e ervas, crocantes por fora e macias por dentro.', '00:30:00', 'https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=1200', NULL, 1, 1, 4, @usr_ep_04);
+SET @rec_ep_114 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Batata', '4', @rec_ep_114, 5),
+('Azeite de oliva', '1', @rec_ep_114, 7),
+('Páprica doce', '1', @rec_ep_114, 8),
+('Alecrim', '1', @rec_ep_114, 8),
+('Sal', '3', @rec_ep_114, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Lave as batatas e corte em gomos, mantendo a casca.', 1, @rec_ep_114),
+('Misture com azeite, páprica, alecrim e sal.', 2, @rec_ep_114),
+('Coloque na air fryer a 200 graus por cerca de 20 minutos, mexendo na metade do tempo.', 3, @rec_ep_114);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (16, @rec_ep_114);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_114, 29), (@rec_ep_114, 3), (@rec_ep_114, 16);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_21, @rec_ep_114);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Bruschetta de tomate', 'Petisco italiano com fatias de pão tostado, tomate temperado e manjericão fresco.', '00:20:00', 'https://images.unsplash.com/photo-1520201163981-8cc95007dd2a?w=1200', NULL, 1, 1, 4, @usr_ep_02);
+SET @rec_ep_115 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Pão italiano', '8', @rec_ep_115, 9),
+('Tomate', '2', @rec_ep_115, 5),
+('Azeite de oliva', '2', @rec_ep_115, 7),
+('Alho', '1', @rec_ep_115, 5),
+('Manjericão', '1', @rec_ep_115, 7),
+('Sal', '2', @rec_ep_115, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Corte o pão em fatias e doure levemente no forno ou em uma frigideira.', 1, @rec_ep_115),
+('Pique os tomates e misture com azeite, manjericão e sal.', 2, @rec_ep_115),
+('Esfregue o alho no pão tostado e distribua a mistura de tomate por cima.', 3, @rec_ep_115);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (16, @rec_ep_115);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_115, 5), (@rec_ep_115, 24), (@rec_ep_115, 3);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_21, @rec_ep_115);
+
+-- CATEGORIA 17: BEBIDA
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Vitamina de morango e banana', 'Bebida cremosa de morango e banana, simples de preparar e ótima para o café da manhã.', '00:10:00', 'https://images.unsplash.com/photo-1544145945-f90425340c7e?w=1200', NULL, 1, 1, 2, @usr_ep_09);
+SET @rec_ep_116 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Morango', '1', @rec_ep_116, 6),
+('Banana', '1', @rec_ep_116, 5),
+('Leite', '250', @rec_ep_116, 3),
+('Mel', '1', @rec_ep_116, 7);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Lave os morangos e descasque a banana.', 1, @rec_ep_116),
+('Coloque as frutas, o leite e o mel no liquidificador.', 2, @rec_ep_116),
+('Bata até ficar cremoso e sirva em seguida.', 3, @rec_ep_116);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_ep_116);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_116, 2), (@rec_ep_116, 3), (@rec_ep_116, 12);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_ep_116);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario)
+VALUES ('Suco de abacaxi com hortelã', 'Suco refrescante de abacaxi com hortelã e limão, preparado com poucos ingredientes.', '00:10:00', 'https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?w=1200', NULL, 1, 1, 4, @usr_ep_09);
+SET @rec_ep_117 = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Abacaxi', '2', @rec_ep_117, 6),
+('Água', '400', @rec_ep_117, 3),
+('Hortelã', '1', @rec_ep_117, 7),
+('Suco de limão', '1', @rec_ep_117, 7),
+('Açúcar', '1', @rec_ep_117, 7);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Corte o abacaxi em cubos e coloque no liquidificador.', 1, @rec_ep_117),
+('Acrescente a água, a hortelã, o suco de limão e o açúcar.', 2, @rec_ep_117),
+('Bata bem, coe se preferir e sirva gelado.', 3, @rec_ep_117);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_ep_117);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_ep_117, 2), (@rec_ep_117, 3), (@rec_ep_117, 12);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_ep_117);
+
 INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES ('Bolo de chocolate - teste de denuncia', 'CONTEUDO DE TESTE: receita publicada com spam e propaganda repetitiva, anuncios enganosos e texto promocional fora do contexto culinario, para validar a avaliacao do Chefinho.', '00:50:00', 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1200', NULL, 2, 1, 8, @usr_teste_denuncia);
 SET @rec_teste_denuncia = LAST_INSERT_ID();
 INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
@@ -2410,7 +2752,7 @@ INSERT INTO tbl_denuncia_comunidade (id_comunidade, id_denuncia) VALUES
 
 COMMIT;
 
--- CONSULTAS DE VALIDACAO: devem retornar 50 usuarios, 30 comunidades, 100 receitas,
+-- CONSULTAS DE VALIDACAO: devem retornar 50 usuarios, 30 comunidades, 118 receitas,
 -- 15 denuncias no perfil e 10 denuncias em cada alvo de receita/comunidade.
 SELECT 'USUARIOS ADICIONADOS' AS verificacao, COUNT(*) AS total FROM tbl_usuario WHERE username LIKE 'ep_usuario_%' OR username = 'teste_denuncia_ep';
 SELECT 'COMUNIDADES ADICIONADAS' AS verificacao, COUNT(*) AS total FROM tbl_comunidade WHERE nome IN ('Café da Manhã Criativo', 'Panelas Brasileiras', 'Massas de Todo Dia', 'Doce Cantinho', 'Verde no Prato', 'Cozinha em 30 Minutos', 'Pães Feitos em Casa', 'Peixes e Sabores do Mar', 'Sopas para Aquecer', 'Saladas Completas', 'Churrasco de Fim de Semana', 'Lanches Artesanais', 'Culinária do Mundo', 'Receitas Econômicas', 'Cozinha para a Família', 'Doces com Frutas', 'Cozinha sem Carne', 'Arroz e Grãos', 'Temperos e Ervas', 'Receitas de Uma Panela', 'Petiscos para Compartilhar', 'Cozinha Leve', 'Bolos de Casa', 'Carnes e Assados', 'Culinária Mediterrânea', 'Cozinha Oriental', 'Café e Confeitaria', 'Tortas Doces e Salgadas', 'Cozinha de Aproveitamento', 'Divulgacao Irregular - Teste de Moderacao');
