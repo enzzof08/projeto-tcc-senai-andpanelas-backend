@@ -56,7 +56,7 @@ create table tbl_em_alta (
 
 create table tbl_unidade_medida (
 	id			int not null auto_increment primary key,
-	unidade		varchar(6) not null
+	unidade		varchar(20) not null
 );
 
 create table tbl_geladeira_ingrediente (
@@ -771,7 +771,11 @@ insert into tbl_unidade_medida (unidade) values
 ('kg'),
 ('ml'),
 ('L'),
-('un');
+('un'),
+('xícara'),
+('colher de sopa'),
+('colher de chá'),
+('fatia');
 
 INSERT INTO tbl_categoria (categoria) VALUES
 ('Café da manhã'),
@@ -781,6 +785,15 @@ INSERT INTO tbl_categoria (categoria) VALUES
 ('Lanche'),
 ('Sopa'),
 ('Salada'),
+('Doces'),
+('Bolos e tortas'),
+('Salgados'),
+('Molho'),
+('Pães'),
+('Fitness'),
+('Vegetarianas'),
+('Veganas'),
+('Petiscos'),
 ('Bebida');
 
 INSERT INTO tbl_tag (nome_tag) VALUES
