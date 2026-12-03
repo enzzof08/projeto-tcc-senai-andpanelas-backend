@@ -18,7 +18,7 @@ descricao, banner_url, foto_perfil, email_verificado
 '1999-03-18',
 'Confeiteira nas horas vagas e apaixonada por cafés da manhã especiais.',
 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1600',
-'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400',
+'https://randomuser.me/api/portraits/women/0.jpg',
 TRUE
 ),
 (
@@ -30,7 +30,7 @@ TRUE
 '1997-11-05',
 'Fã de carnes na brasa, hambúrguer artesanal e almoços em família.',
 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600',
-'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400',
+'https://randomuser.me/api/portraits/men/0.jpg',
 TRUE
 ),
 (
@@ -42,7 +42,7 @@ TRUE
 '2002-07-29',
 'Receitas leves, saladas criativas e praticidade para a rotina.',
 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1600',
-'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400',
+'https://randomuser.me/api/portraits/women/1.jpg',
 TRUE
 ),
 (
@@ -54,7 +54,7 @@ TRUE
 '1998-01-12',
 'Explorando massas, risotos e jantares descomplicados.',
 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=1600',
-'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400',
+'https://randomuser.me/api/portraits/men/1.jpg',
 TRUE
 ),
 (
@@ -66,7 +66,7 @@ TRUE
 '2001-08-10',
 'Culinária vegetariana, caldos quentinhos e comida com afeto.',
 'https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1600',
-'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400',
+'https://randomuser.me/api/portraits/women/2.jpg',
 TRUE
 );
 
@@ -476,55 +476,55 @@ WHERE NOT EXISTS (
 );
 
 INSERT INTO tbl_usuario (nome, username, email, senha, data_nascimento, descricao, banner_url, foto_perfil, email_verificado) VALUES
-('Ana Clara Souza', 'ep_usuario_001', 'usuario001@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-02-02', 'Cozinha simples, receitas de família e boas ideias para o almoço.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Bruno Martins', 'ep_usuario_002', 'usuario002@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-03-03', 'Gosto de testar massas, molhos e combinações diferentes.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Larissa Oliveira', 'ep_usuario_003', 'usuario003@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-04-04', 'Compartilho doces, bolos e sobremesas para dividir com amigos.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Pedro Henrique Lima', 'ep_usuario_004', 'usuario004@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-05-05', 'Churrasco, pratos caseiros e receitas para o fim de semana.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Mariana Costa', 'ep_usuario_005', 'usuario005@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-06-06', 'Receitas práticas, saladas e refeições para a rotina.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Gabriel Ferreira', 'ep_usuario_006', 'usuario006@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-07-07', 'Curioso por culinárias do mundo e temperos aromáticos.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Beatriz Almeida', 'ep_usuario_007', 'usuario007@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-08-08', 'Pães, cafés da manhã e preparos feitos com carinho.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Lucas Rodrigues', 'ep_usuario_008', 'usuario008@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-09-09', 'Comida brasileira, arroz soltinho e acompanhamentos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Isabela Santos', 'ep_usuario_009', 'usuario009@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-10-10', 'Doces fáceis e sobremesas para todas as ocasiões.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Rafael Nogueira', 'ep_usuario_010', 'usuario010@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-11-11', 'Gosto de preparar pratos com frango, legumes e ervas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Camila Ribeiro', 'ep_usuario_011', 'usuario011@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-12-12', 'Culinária vegetariana e aproveitamento de ingredientes.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Enzo Carvalho', 'ep_usuario_012', 'usuario012@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-01-13', 'Massas frescas, risotos e molhos feitos em casa.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Sofia Gomes', 'ep_usuario_013', 'usuario013@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-02-14', 'Lanches rápidos e ideias para receber visitas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Matheus Barbosa', 'ep_usuario_014', 'usuario014@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-03-15', 'Receitas econômicas e refeições para compartilhar.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Julia Fernandes', 'ep_usuario_015', 'usuario015@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-04-16', 'Bolos, biscoitos e confeitaria caseira.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Thiago Rocha', 'ep_usuario_016', 'usuario016@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2004-05-17', 'Peixes, frutos do mar e pratos leves.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Manuela Dias', 'ep_usuario_017', 'usuario017@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1988-06-18', 'Comida afetiva, sopas e caldos.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Gustavo Teixeira', 'ep_usuario_018', 'usuario018@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-07-19', 'Grelhados, carnes e acompanhamentos variados.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Valentina Moreira', 'ep_usuario_019', 'usuario019@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-08-20', 'Saladas coloridas e refeições equilibradas.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Felipe Mendes', 'ep_usuario_020', 'usuario020@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-09-21', 'Culinária prática para quem tem pouco tempo.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Helena Freitas', 'ep_usuario_021', 'usuario021@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-10-22', 'Pães artesanais, fermentação e massas assadas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Caio Cardoso', 'ep_usuario_022', 'usuario022@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-11-23', 'Receitas de família e pratos tradicionais.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Lívia Correia', 'ep_usuario_023', 'usuario023@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-12-24', 'Sobremesas com frutas e ingredientes simples.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('João Pedro Batista', 'ep_usuario_024', 'usuario024@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-01-25', 'Cozinha do dia a dia e preparo em uma panela.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Laura Monteiro', 'ep_usuario_025', 'usuario025@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-02-26', 'Receitas sem carne e combinações criativas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Vitor Azevedo', 'ep_usuario_026', 'usuario026@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-03-27', 'Hambúrgueres, sanduíches e petiscos.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Nicole Moraes', 'ep_usuario_027', 'usuario027@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-04-01', 'Bebidas naturais e cafés especiais.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Samuel Pinto', 'ep_usuario_028', 'usuario028@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-05-02', 'Pratos assados e refeições para reunir a família.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Giovanna Lopes', 'ep_usuario_029', 'usuario029@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-06-03', 'Massas, tortas e preparos de forno.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Andréia Campos', 'ep_usuario_030', 'usuario030@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-07-04', 'Receitas regionais e ingredientes brasileiros.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Davi Cunha', 'ep_usuario_031', 'usuario031@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-08-05', 'Culinária asiática e pratos com legumes.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Melissa Vieira', 'ep_usuario_032', 'usuario032@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-09-06', 'Café da manhã, panquecas e preparos rápidos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Henrique Melo', 'ep_usuario_033', 'usuario033@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2004-10-07', 'Cozinha de aproveitamento e receitas econômicas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Clara Duarte', 'ep_usuario_034', 'usuario034@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1988-11-08', 'Doces, geleias e sobremesas geladas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Leonardo Reis', 'ep_usuario_035', 'usuario035@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-12-09', 'Carnes assadas e temperos caseiros.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Yasmin Castro', 'ep_usuario_036', 'usuario036@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-01-10', 'Pratos vegetarianos e saladas completas.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Murilo Farias', 'ep_usuario_037', 'usuario037@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-02-11', 'Pizzas, focaccias e pães salgados.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Alice Peixoto', 'ep_usuario_038', 'usuario038@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-03-12', 'Receitas para crianças e lanches feitos em casa.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Eduardo Pires', 'ep_usuario_039', 'usuario039@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-04-13', 'Caldos, sopas e refeições para dias frios.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Isadora Machado', 'ep_usuario_040', 'usuario040@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-05-14', 'Culinária mediterrânea e pratos com azeite.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Pietro Andrade', 'ep_usuario_041', 'usuario041@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-06-15', 'Receitas rápidas para almoço e jantar.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Cecília Ramos', 'ep_usuario_042', 'usuario042@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-07-16', 'Bolos simples, biscoitos e sobremesas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Daniela Batista', 'ep_usuario_043', 'usuario043@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-08-17', 'Pratos com grãos, leguminosas e verduras.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
-('Arthur Xavier', 'ep_usuario_044', 'usuario044@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-09-18', 'Grelhados, molhos e acompanhamentos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400', TRUE),
-('Esther Martins', 'ep_usuario_045', 'usuario045@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-10-19', 'Tortas doces e salgadas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE),
-('Bernardo Nunes', 'ep_usuario_046', 'usuario046@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-11-20', 'Comida caseira e receitas para congelar.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400', TRUE),
-('Rebeca Tavares', 'ep_usuario_047', 'usuario047@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-12-21', 'Bebidas refrescantes e receitas com frutas.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400', TRUE),
-('Otávio Brito', 'ep_usuario_048', 'usuario048@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-01-22', 'Preparos tradicionais e comida de panela.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=400', TRUE),
-('Amanda Siqueira', 'ep_usuario_049', 'usuario049@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-02-23', 'Lanches, pastas e petiscos para compartilhar.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400', TRUE),
+('Ana Clara Souza', 'ep_usuario_001', 'usuario001@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-02-02', 'Cozinha simples, receitas de família e boas ideias para o almoço.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/3.jpg', TRUE),
+('Bruno Martins', 'ep_usuario_002', 'usuario002@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-03-03', 'Gosto de testar massas, molhos e combinações diferentes.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/2.jpg', TRUE),
+('Larissa Oliveira', 'ep_usuario_003', 'usuario003@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-04-04', 'Compartilho doces, bolos e sobremesas para dividir com amigos.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/4.jpg', TRUE),
+('Pedro Henrique Lima', 'ep_usuario_004', 'usuario004@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-05-05', 'Churrasco, pratos caseiros e receitas para o fim de semana.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/3.jpg', TRUE),
+('Mariana Costa', 'ep_usuario_005', 'usuario005@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-06-06', 'Receitas práticas, saladas e refeições para a rotina.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/5.jpg', TRUE),
+('Gabriel Ferreira', 'ep_usuario_006', 'usuario006@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-07-07', 'Curioso por culinárias do mundo e temperos aromáticos.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/4.jpg', TRUE),
+('Beatriz Almeida', 'ep_usuario_007', 'usuario007@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-08-08', 'Pães, cafés da manhã e preparos feitos com carinho.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/6.jpg', TRUE),
+('Lucas Rodrigues', 'ep_usuario_008', 'usuario008@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-09-09', 'Comida brasileira, arroz soltinho e acompanhamentos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/5.jpg', TRUE),
+('Isabela Santos', 'ep_usuario_009', 'usuario009@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-10-10', 'Doces fáceis e sobremesas para todas as ocasiões.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/7.jpg', TRUE),
+('Rafael Nogueira', 'ep_usuario_010', 'usuario010@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-11-11', 'Gosto de preparar pratos com frango, legumes e ervas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/6.jpg', TRUE),
+('Camila Ribeiro', 'ep_usuario_011', 'usuario011@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-12-12', 'Culinária vegetariana e aproveitamento de ingredientes.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/8.jpg', TRUE),
+('Enzo Carvalho', 'ep_usuario_012', 'usuario012@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-01-13', 'Massas frescas, risotos e molhos feitos em casa.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/7.jpg', TRUE),
+('Sofia Gomes', 'ep_usuario_013', 'usuario013@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-02-14', 'Lanches rápidos e ideias para receber visitas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/9.jpg', TRUE),
+('Matheus Barbosa', 'ep_usuario_014', 'usuario014@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-03-15', 'Receitas econômicas e refeições para compartilhar.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/8.jpg', TRUE),
+('Julia Fernandes', 'ep_usuario_015', 'usuario015@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-04-16', 'Bolos, biscoitos e confeitaria caseira.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/10.jpg', TRUE),
+('Thiago Rocha', 'ep_usuario_016', 'usuario016@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2004-05-17', 'Peixes, frutos do mar e pratos leves.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/9.jpg', TRUE),
+('Manuela Dias', 'ep_usuario_017', 'usuario017@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1988-06-18', 'Comida afetiva, sopas e caldos.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/11.jpg', TRUE),
+('Gustavo Teixeira', 'ep_usuario_018', 'usuario018@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-07-19', 'Grelhados, carnes e acompanhamentos variados.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/10.jpg', TRUE),
+('Valentina Moreira', 'ep_usuario_019', 'usuario019@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-08-20', 'Saladas coloridas e refeições equilibradas.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/12.jpg', TRUE),
+('Felipe Mendes', 'ep_usuario_020', 'usuario020@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-09-21', 'Culinária prática para quem tem pouco tempo.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/11.jpg', TRUE),
+('Helena Freitas', 'ep_usuario_021', 'usuario021@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-10-22', 'Pães artesanais, fermentação e massas assadas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/13.jpg', TRUE),
+('Caio Cardoso', 'ep_usuario_022', 'usuario022@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-11-23', 'Receitas de família e pratos tradicionais.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/12.jpg', TRUE),
+('Lívia Correia', 'ep_usuario_023', 'usuario023@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-12-24', 'Sobremesas com frutas e ingredientes simples.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/14.jpg', TRUE),
+('João Pedro Batista', 'ep_usuario_024', 'usuario024@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-01-25', 'Cozinha do dia a dia e preparo em uma panela.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/13.jpg', TRUE),
+('Laura Monteiro', 'ep_usuario_025', 'usuario025@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-02-26', 'Receitas sem carne e combinações criativas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/15.jpg', TRUE),
+('Vitor Azevedo', 'ep_usuario_026', 'usuario026@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-03-27', 'Hambúrgueres, sanduíches e petiscos.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/14.jpg', TRUE),
+('Nicole Moraes', 'ep_usuario_027', 'usuario027@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-04-01', 'Bebidas naturais e cafés especiais.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/16.jpg', TRUE),
+('Samuel Pinto', 'ep_usuario_028', 'usuario028@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-05-02', 'Pratos assados e refeições para reunir a família.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/15.jpg', TRUE),
+('Giovanna Lopes', 'ep_usuario_029', 'usuario029@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-06-03', 'Massas, tortas e preparos de forno.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/17.jpg', TRUE),
+('Andréia Campos', 'ep_usuario_030', 'usuario030@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-07-04', 'Receitas regionais e ingredientes brasileiros.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/women/18.jpg', TRUE),
+('Davi Cunha', 'ep_usuario_031', 'usuario031@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-08-05', 'Culinária asiática e pratos com legumes.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/men/16.jpg', TRUE),
+('Melissa Vieira', 'ep_usuario_032', 'usuario032@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-09-06', 'Café da manhã, panquecas e preparos rápidos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/women/19.jpg', TRUE),
+('Henrique Melo', 'ep_usuario_033', 'usuario033@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2004-10-07', 'Cozinha de aproveitamento e receitas econômicas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/men/17.jpg', TRUE),
+('Clara Duarte', 'ep_usuario_034', 'usuario034@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1988-11-08', 'Doces, geleias e sobremesas geladas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/women/20.jpg', TRUE),
+('Leonardo Reis', 'ep_usuario_035', 'usuario035@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1989-12-09', 'Carnes assadas e temperos caseiros.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/men/18.jpg', TRUE),
+('Yasmin Castro', 'ep_usuario_036', 'usuario036@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1990-01-10', 'Pratos vegetarianos e saladas completas.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/women/21.jpg', TRUE),
+('Murilo Farias', 'ep_usuario_037', 'usuario037@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-02-11', 'Pizzas, focaccias e pães salgados.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/men/19.jpg', TRUE),
+('Alice Peixoto', 'ep_usuario_038', 'usuario038@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-03-12', 'Receitas para crianças e lanches feitos em casa.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/women/22.jpg', TRUE),
+('Eduardo Pires', 'ep_usuario_039', 'usuario039@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-04-13', 'Caldos, sopas e refeições para dias frios.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/men/20.jpg', TRUE),
+('Isadora Machado', 'ep_usuario_040', 'usuario040@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-05-14', 'Culinária mediterrânea e pratos com azeite.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/women/23.jpg', TRUE),
+('Pietro Andrade', 'ep_usuario_041', 'usuario041@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1995-06-15', 'Receitas rápidas para almoço e jantar.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/men/21.jpg', TRUE),
+('Cecília Ramos', 'ep_usuario_042', 'usuario042@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-07-16', 'Bolos simples, biscoitos e sobremesas.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/women/24.jpg', TRUE),
+('Daniela Batista', 'ep_usuario_043', 'usuario043@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1997-08-17', 'Pratos com grãos, leguminosas e verduras.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/25.jpg', TRUE),
+('Arthur Xavier', 'ep_usuario_044', 'usuario044@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-09-18', 'Grelhados, molhos e acompanhamentos.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/22.jpg', TRUE),
+('Esther Martins', 'ep_usuario_045', 'usuario045@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-10-19', 'Tortas doces e salgadas.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/26.jpg', TRUE),
+('Bernardo Nunes', 'ep_usuario_046', 'usuario046@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2000-11-20', 'Comida caseira e receitas para congelar.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://randomuser.me/api/portraits/men/23.jpg', TRUE),
+('Rebeca Tavares', 'ep_usuario_047', 'usuario047@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2001-12-21', 'Bebidas refrescantes e receitas com frutas.', 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600', 'https://randomuser.me/api/portraits/women/27.jpg', TRUE),
+('Otávio Brito', 'ep_usuario_048', 'usuario048@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2002-01-22', 'Preparos tradicionais e comida de panela.', 'https://images.unsplash.com/photo-1547592180-85f173990554?w=1600', 'https://randomuser.me/api/portraits/men/24.jpg', TRUE),
+('Amanda Siqueira', 'ep_usuario_049', 'usuario049@teste.entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '2003-02-23', 'Lanches, pastas e petiscos para compartilhar.', 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1600', 'https://randomuser.me/api/portraits/women/28.jpg', TRUE),
 ('Perfil Teste de Moderacao', 'teste_denuncia_ep', 'teste.denuncia@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1998-06-15', 'CONTA FICTICIA DE TESTE: spam e propaganda repetitiva. Esta descricao foi criada para validar a moderacao de conteudo pelo Chefinho.', 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1600', 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400', TRUE);
 
 SET @usr_ep_01 = (SELECT id FROM tbl_usuario WHERE username = 'ep_usuario_001');
@@ -3069,26 +3069,6 @@ INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (7, @rec_nov
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_019, 10), (@rec_nova_019, 11), (@rec_nova_019, 12);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_10, @rec_nova_019);
 
--- CATEGORIA 7: Salada de quinoa com legumes
-INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
-'Salada de quinoa com legumes', 'Quinoa misturada a pepino, tomate e ervas, com tempero cítrico.', '00:25:00', 'https://images.unsplash.com/photo-1505576399270-565b52d4ac71?auto=format&fit=crop&w=1200', NULL, 2, 1, 4, @usr_ep_20);
-SET @rec_nova_020 = LAST_INSERT_ID();
-INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
-('Quinoa', '160', @rec_nova_020, 1),
-('Pepino', '1', @rec_nova_020, 5),
-('Tomate', '2', @rec_nova_020, 5),
-('Salsinha', '15', @rec_nova_020, 1),
-('Limão', '1', @rec_nova_020, 5),
-('Azeite', '15', @rec_nova_020, 3),
-('Sal', '2', @rec_nova_020, 1);
-INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
-('Cozinhe a quinoa em água até ficar macia e deixe esfriar.', 1, @rec_nova_020),
-('Corte o pepino e o tomate em cubos e pique a salsinha.', 2, @rec_nova_020),
-('Misture tudo e tempere com suco de limão, azeite e sal.', 3, @rec_nova_020);
-INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (7, @rec_nova_020);
-INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_020, 10), (@rec_nova_020, 11), (@rec_nova_020, 12);
-INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_10, @rec_nova_020);
-
 -- CATEGORIA 7: Salada de grão-de-bico com pepino
 INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
 'Salada de grão-de-bico com pepino', 'Salada fria de grão-de-bico, pepino e tomate com molho leve de limão.', '00:20:00', 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200', NULL, 1, 1, 4, @usr_ep_21);
@@ -3256,25 +3236,6 @@ INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (10, @rec_no
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_029, 5), (@rec_nova_029, 8), (@rec_nova_029, 16);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_28, @rec_nova_029);
 
--- CATEGORIA 10: Pastel assado de queijo
-INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
-'Pastel assado de queijo', 'Pastéis de forno recheados com queijo e orégano, com massa dourada e leve.', '00:45:00', 'https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=1200', NULL, 2, 1, 6, @usr_ep_30);
-SET @rec_nova_030 = LAST_INSERT_ID();
-INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
-('Farinha de trigo', '250', @rec_nova_030, 1),
-('Manteiga', '80', @rec_nova_030, 1),
-('Leite', '80', @rec_nova_030, 3),
-('Queijo muçarela', '120', @rec_nova_030, 1),
-('Ovo', '1', @rec_nova_030, 5),
-('Orégano', '2', @rec_nova_030, 8);
-INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
-('Misture a farinha, a manteiga e o leite até formar uma massa macia.', 1, @rec_nova_030),
-('Abra a massa, corte discos e recheie com queijo e orégano; feche as bordas.', 2, @rec_nova_030),
-('Pincele com ovo batido e asse a 190°C até dourar.', 3, @rec_nova_030);
-INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (10, @rec_nova_030);
-INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_030, 5), (@rec_nova_030, 8), (@rec_nova_030, 16);
-INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_28, @rec_nova_030);
-
 -- CATEGORIA 11: Molho de tomate caseiro
 INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
 'Molho de tomate caseiro', 'Molho de tomate cozido lentamente com alho, cebola e manjericão.', '00:35:00', 'https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=1200', NULL, 1, 1, 4, @usr_ep_31);
@@ -3312,43 +3273,6 @@ INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
 INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (11, @rec_nova_032);
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_032, 3), (@rec_nova_032, 10), (@rec_nova_032, 24);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_19, @rec_nova_032);
-
--- CATEGORIA 11: Maionese caseira de alho
-INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
-'Maionese caseira de alho', 'Maionese cremosa preparada com alho, limão e óleo, ideal para sanduíches e acompanhamentos.', '00:15:00', 'https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?auto=format&fit=crop&w=1200', NULL, 2, 2, 4, @usr_ep_33);
-SET @rec_nova_033 = LAST_INSERT_ID();
-INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
-('Ovo', '1', @rec_nova_033, 5),
-('Alho', '1', @rec_nova_033, 5),
-('Óleo', '200', @rec_nova_033, 3),
-('Limão', '1', @rec_nova_033, 5),
-('Sal', '3', @rec_nova_033, 1);
-INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
-('Coloque o ovo, o alho, o suco de limão e o sal no copo do liquidificador.', 1, @rec_nova_033),
-('Bata em velocidade baixa e adicione o óleo em fio até a mistura engrossar.', 2, @rec_nova_033),
-('Transfira para um recipiente limpo, mantenha refrigerado e consuma em curto prazo.', 3, @rec_nova_033);
-INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (11, @rec_nova_033);
-INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_033, 3), (@rec_nova_033, 10), (@rec_nova_033, 24);
-INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_19, @rec_nova_033);
-
--- CATEGORIA 12: Pão integral caseiro
-INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
-'Pão integral caseiro', 'Pão integral macio feito com farinha integral, água, fermento e um pouco de azeite.', '02:00:00', 'https://images.unsplash.com/photo-1608198093002-ad4e005484c2?auto=format&fit=crop&w=1200', NULL, 1, 2, 8, @usr_ep_34);
-SET @rec_nova_034 = LAST_INSERT_ID();
-INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
-('Farinha integral', '300', @rec_nova_034, 1),
-('Farinha de trigo', '150', @rec_nova_034, 1),
-('Água morna', '300', @rec_nova_034, 3),
-('Fermento biológico seco', '10', @rec_nova_034, 1),
-('Azeite', '20', @rec_nova_034, 3),
-('Sal', '8', @rec_nova_034, 1);
-INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
-('Misture as farinhas, o fermento e o sal; acrescente a água e o azeite.', 1, @rec_nova_034),
-('Sove até obter uma massa elástica, cubra e deixe crescer até dobrar de volume.', 2, @rec_nova_034),
-('Modele, coloque em forma untada e asse a 190°C até dourar e soar oco ao bater na base.', 3, @rec_nova_034);
-INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (12, @rec_nova_034);
-INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_034, 1), (@rec_nova_034, 3), (@rec_nova_034, 16);
-INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_07, @rec_nova_034);
 
 -- CATEGORIA 12: Broa de milho caseira
 INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
@@ -3632,23 +3556,6 @@ INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
 INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_nova_049);
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_049, 2), (@rec_nova_049, 3), (@rec_nova_049, 12);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_nova_049);
-
--- CATEGORIA 17: Suco cremoso de maracujá
-INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
-'Suco cremoso de maracujá', 'Bebida de maracujá batida com água e um toque de leite para uma textura cremosa.', '00:10:00', 'https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=1200', NULL, 1, 1, 2, @usr_ep_01);
-SET @rec_nova_050 = LAST_INSERT_ID();
-INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
-('Maracujá', '2', @rec_nova_050, 5),
-('Água gelada', '300', @rec_nova_050, 3),
-('Leite', '100', @rec_nova_050, 3),
-('Açúcar', '20', @rec_nova_050, 1);
-INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
-('Retire a polpa dos maracujás.', 1, @rec_nova_050),
-('Bata rapidamente a polpa com a água e passe por uma peneira para retirar as sementes.', 2, @rec_nova_050),
-('Volte o líquido ao liquidificador, acrescente o leite e o açúcar e bata até misturar.', 3, @rec_nova_050);
-INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_nova_050);
-INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_nova_050, 2), (@rec_nova_050, 3), (@rec_nova_050, 12);
-INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_nova_050);
 
 -- CATEGORIA 17: Smoothie de frutas vermelhas
 INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
@@ -5019,3 +4926,39 @@ FROM (
     GROUP BY cr.id_receita
     HAVING COUNT(*) >= 3
 ) AS receitas_comunidade;
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
+'Pão de leite caseiro', 'Pão macio e levemente adocicado, feito com leite, manteiga e fermento biológico.', '01:30:00', 'https://images.unsplash.com/photo-1707915317302-9565553eea02?auto=format&fit=crop&w=1200', NULL, 1, 2, 2, @usr_ep_01);
+SET @rec_pao_leite = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Farinha de trigo', '500', @rec_pao_leite, 1),
+('Leite', '250', @rec_pao_leite, 3),
+('Açúcar', '50', @rec_pao_leite, 1),
+('Manteiga', '50', @rec_pao_leite, 1),
+('Ovo', '1', @rec_pao_leite, 5),
+('Fermento biológico seco', '10', @rec_pao_leite, 1),
+('Sal', '8', @rec_pao_leite, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Aqueça o leite e dissolva nele o açúcar, a manteiga e o fermento.', 1, @rec_pao_leite),
+('Misture a farinha, o ovo e o sal, sove até obter uma massa lisa, deixe crescer até dobrar de volume e modele.', 2, @rec_pao_leite),
+('Coloque em forma untada, deixe crescer de novo e asse a 180°C por cerca de 30 minutos.', 3, @rec_pao_leite);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (12, @rec_pao_leite);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_pao_leite, 2), (@rec_pao_leite, 12);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_07, @rec_pao_leite);
+
+INSERT INTO tbl_receita (titulo, descricao, tempo, foto, video, id_custo, id_dificuldade, id_porcao, id_usuario) VALUES (
+'Limonada com hortelã', 'Bebida refrescante de limão e hortelã, adoçada na medida e servida bem gelada.', '00:10:00', 'https://images.unsplash.com/photo-1623157980612-da2c2cdb4c0b?auto=format&fit=crop&w=1200', NULL, 1, 1, 2, @usr_ep_01);
+SET @rec_limonada_hortela = LAST_INSERT_ID();
+INSERT INTO tbl_ingrediente (nome, quantidade, id_receita, id_unidade_medida) VALUES
+('Limão', '3', @rec_limonada_hortela, 5),
+('Hortelã', '10', @rec_limonada_hortela, 1),
+('Açúcar', '30', @rec_limonada_hortela, 1),
+('Água gelada', '500', @rec_limonada_hortela, 3),
+('Gelo', '150', @rec_limonada_hortela, 1);
+INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
+('Esprema o suco dos limões e reserve.', 1, @rec_limonada_hortela),
+('Bata a hortelã com o açúcar e um pouco de água, depois coe.', 2, @rec_limonada_hortela),
+('Misture o suco, a calda de hortelã e a água gelada, sirva com gelo.', 3, @rec_limonada_hortela);
+INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_limonada_hortela);
+INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_limonada_hortela, 2), (@rec_limonada_hortela, 3);
+INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_limonada_hortela);
