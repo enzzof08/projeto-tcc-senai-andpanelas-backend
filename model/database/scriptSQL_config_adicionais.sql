@@ -4962,3 +4962,91 @@ INSERT INTO tbl_modo_preparo (metodo_preparo, ordem_preparo, id_receita) VALUES
 INSERT INTO tbl_receita_categoria (id_categoria, id_receita) VALUES (17, @rec_limonada_hortela);
 INSERT INTO tbl_tag_receita (id_receita, id_tag) VALUES (@rec_limonada_hortela, 2), (@rec_limonada_hortela, 3);
 INSERT INTO tbl_comunidade_receita (id_comunidade, id_receita) VALUES (@com_ep_27, @rec_limonada_hortela);
+
+INSERT INTO tbl_usuario (nome, username, email, senha, data_nascimento, descricao, banner_url, foto_perfil, email_verificado) VALUES
+('Marcel', 'marcel_prof', '09matheushenry@gmail.com', '$2b$10$NVWpA2wmNYY0FDPqzjxUQOvXqXnkFUeo27aT0gyzh7LgdOtBf9RZC', '1990-05-14', 'Prof e cozinheiro', 'https://media.licdn.com/dms/image/v2/C4E16AQHDfBfZDQgMqg/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1616115858674?e=1798070400&v=beta&t=ZZjgL2oiZPXi9AMDH41gY8EqiuZHykkhJE8Gx_jnTuc', 'https://media.licdn.com/dms/image/v2/D4D03AQG0cCRX_nh6Ng/profile-displayphoto-crop_800_800/B4DaIy3uqxHIAM-/0/1796149802301?e=1798070400&v=beta&t=69lxZLGzXbkbZyR-nUhiKVWA_RbWbR9COxiKwu1_Ms8', TRUE),
+('Fernando Leonid', 'fernando_leonid', 'fernando.leonid@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1994-03-08', 'Nao sei fazer um miojo', 'https://media.licdn.com/dms/image/v2/D4E16AQE246pIgqmmNw/profile-displaybackgroundimage-shrink_200_800/B4EZ_t2gupH8AU-/0/1786401918138?e=1798070400&v=beta&t=GvbzE3No7OpiWSskuXNEaIyfo1QXcqRT5n-hGdD1f5Q', 'https://media.licdn.com/dms/image/v2/C4D03AQGovK-uRSM3cw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1581017087335?e=1798070400&v=beta&t=F6yG2_WwkJl2bm8ecoT3MSGQ06s8GmevqK3YCkMZK-E', TRUE),
+('Yuri Komuta', 'yuri_komuta', 'yuri.komuta@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1992-09-21', 'Churrasco caseiro, carnes e receitas de fim de semana.', 'https://media.licdn.com/dms/image/v2/D4D16AQFJFxSxPa6F0A/profile-displaybackgroundimage-shrink_200_800/B4DZljLPXqJMAY-/0/1758305517652?e=1798070400&v=beta&t=Z2LfnLermcWEswvWA_bDcS-1oSgk_z-bXaQoHaupjAc', 'https://media.licdn.com/dms/image/v2/D4D03AQE3Vp-pRteN1g/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1685508713994?e=1798070400&v=beta&t=9ho0wer2u54iqfXIwDMZatLDxnHLpNgJvenJkoADgQk', TRUE),
+('Celso Furtado', 'celso_furtado', 'celso.furtado@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1988-11-02', 'Arroz soltinho, feijão e comida de todo dia.', 'https://media.licdn.com/dms/image/v2/C4D16AQHNqOg6E_rctw/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1624809223788?e=1798070400&v=beta&t=YLKZqSvMTLVtdQAyNzkzKVcbX-10yj70ohdRjulS9Vw', 'https://media.licdn.com/dms/image/v2/D4D03AQGG6kzE0QSsrQ/profile-displayphoto-scale_200_200/B4DaEo5twnKUAc-/0/1791687582302?e=1798070400&v=beta&t=Hcr9ebA0Whn3o67VZ5BgoaWlK1DjT_jND0pBLyw-F44', TRUE),
+('Wendel Santos', 'wendel_santos', 'wendel.santos@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1996-07-30', 'Pratos de forno e receitas para a família.', 'https://images.unsplash.com/photo-1707915317302-9565553eea02?auto=format&fit=crop&w=1600', 'https://media.licdn.com/dms/image/v2/C4D03AQHKfNk5OQ2MtA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1555006748127?e=1798070400&v=beta&t=P2Q9E_anR3_UM-ZRc2sVhC8WB9sjLGyYE6ZR1csJ-14', TRUE),
+('Luiz Antonia', 'luiz_antonia', 'luiz.antonia@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1991-02-17', 'Lanches, pães caseiros e receitas rápidas.', 'https://media.licdn.com/dms/image/v2/D5616AQFhzw1eWivKcA/profile-displaybackgroundimage-shrink_200_800/B56ZWLOlQMHoAU-/0/1741797611610?e=1798070400&v=beta&t=O00M4hEq7w_KmxTIuKYWOv3zxs4HvyCfJ3LTjRVGPsU', 'https://media.licdn.com/dms/image/v2/D5603AQHPyA5Walw_Mw/profile-displayphoto-shrink_800_800/B56ZX0jxWtGoAg-/0/1743564773747?e=1798070400&v=beta&t=FABIqdP-ysM2_qAEyFo0B0YCoDJu1EjFsPfr7j_dwl0', TRUE),
+('Diego Morais', 'diego_morais', 'diego.morais@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1993-06-11', 'Saladas frescas e pratos leves para o dia a dia.', 'https://media.licdn.com/dms/image/v2/C4E16AQEf041m66Ji7A/profile-displaybackgroundimage-shrink_200_800/profile-displaybackgroundimage-shrink_200_800/0/1585658030995?e=1798070400&v=beta&t=eX6kO6oTneUBUXtYjKe20GZP6idR0LQGyPiIOQtiTWE', 'https://media.licdn.com/dms/image/v2/C4D03AQF5IKIjMJN6aA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1582300292818?e=1798070400&v=beta&t=17RuRtJLuykxLhZTv9-8SLQARhTgYlVxm-6JdOnDhE0', TRUE),
+('João', 'joao_cozinha', 'joao.cozinha@entrepanelas.com', '$2b$10$4TLX.PxEc3/l94fnHytJwesid0qK3Uys.n6jUAKnuwf6F8kQfuld2', '1999-10-05', 'Comida de panela, caldos e receitas simples.', 'https://images.unsplash.com/photo-1623157980612-da2c2cdb4c0b?auto=format&fit=crop&w=1600', 'https://avatars.githubusercontent.com/u/56160441?v=4', TRUE);
+
+SET @usr_marcel_prof = (SELECT id FROM tbl_usuario WHERE username = 'marcel_prof');
+SET @usr_fernando_leonid = (SELECT id FROM tbl_usuario WHERE username = 'fernando_leonid');
+SET @usr_yuri_komuta = (SELECT id FROM tbl_usuario WHERE username = 'yuri_komuta');
+SET @usr_celso_furtado = (SELECT id FROM tbl_usuario WHERE username = 'celso_furtado');
+SET @usr_wendel_santos = (SELECT id FROM tbl_usuario WHERE username = 'wendel_santos');
+SET @usr_luiz_antonia = (SELECT id FROM tbl_usuario WHERE username = 'luiz_antonia');
+SET @usr_diego_morais = (SELECT id FROM tbl_usuario WHERE username = 'diego_morais');
+SET @usr_joao_cozinha = (SELECT id FROM tbl_usuario WHERE username = 'joao_cozinha');
+
+INSERT INTO tbl_comunidade_usuario (id_comunidade, id_usuario, eh_criador) VALUES
+(@com_ep_15, @usr_marcel_prof, FALSE),
+(@com_ep_17, @usr_marcel_prof, FALSE),
+(@com_ep_08, @usr_fernando_leonid, FALSE),
+(@com_ep_13, @usr_yuri_komuta, FALSE),
+(@com_ep_20, @usr_celso_furtado, FALSE),
+(@com_ep_26, @usr_wendel_santos, FALSE),
+(@com_ep_09, @usr_luiz_antonia, FALSE),
+(@com_ep_12, @usr_diego_morais, FALSE),
+(@com_ep_22, @usr_joao_cozinha, FALSE);
+
+INSERT INTO tbl_seguidor (id_seguidor, id_seguido) VALUES
+(@usr_marcel_prof, @usr_fernando_leonid),
+(@usr_marcel_prof, @usr_yuri_komuta),
+(@usr_marcel_prof, @usr_celso_furtado),
+(@usr_marcel_prof, @usr_wendel_santos),
+(@usr_marcel_prof, @usr_luiz_antonia),
+(@usr_marcel_prof, @usr_diego_morais),
+(@usr_marcel_prof, @usr_joao_cozinha),
+(@usr_fernando_leonid, @usr_marcel_prof),
+(@usr_fernando_leonid, @usr_yuri_komuta),
+(@usr_fernando_leonid, @usr_celso_furtado),
+(@usr_fernando_leonid, @usr_wendel_santos),
+(@usr_fernando_leonid, @usr_luiz_antonia),
+(@usr_fernando_leonid, @usr_diego_morais),
+(@usr_fernando_leonid, @usr_joao_cozinha),
+(@usr_yuri_komuta, @usr_marcel_prof),
+(@usr_yuri_komuta, @usr_fernando_leonid),
+(@usr_yuri_komuta, @usr_celso_furtado),
+(@usr_yuri_komuta, @usr_wendel_santos),
+(@usr_yuri_komuta, @usr_luiz_antonia),
+(@usr_yuri_komuta, @usr_diego_morais),
+(@usr_yuri_komuta, @usr_joao_cozinha),
+(@usr_celso_furtado, @usr_marcel_prof),
+(@usr_celso_furtado, @usr_fernando_leonid),
+(@usr_celso_furtado, @usr_yuri_komuta),
+(@usr_celso_furtado, @usr_wendel_santos),
+(@usr_celso_furtado, @usr_luiz_antonia),
+(@usr_celso_furtado, @usr_diego_morais),
+(@usr_celso_furtado, @usr_joao_cozinha),
+(@usr_wendel_santos, @usr_marcel_prof),
+(@usr_wendel_santos, @usr_fernando_leonid),
+(@usr_wendel_santos, @usr_yuri_komuta),
+(@usr_wendel_santos, @usr_celso_furtado),
+(@usr_wendel_santos, @usr_luiz_antonia),
+(@usr_wendel_santos, @usr_diego_morais),
+(@usr_wendel_santos, @usr_joao_cozinha),
+(@usr_luiz_antonia, @usr_marcel_prof),
+(@usr_luiz_antonia, @usr_fernando_leonid),
+(@usr_luiz_antonia, @usr_yuri_komuta),
+(@usr_luiz_antonia, @usr_celso_furtado),
+(@usr_luiz_antonia, @usr_wendel_santos),
+(@usr_luiz_antonia, @usr_diego_morais),
+(@usr_luiz_antonia, @usr_joao_cozinha),
+(@usr_diego_morais, @usr_marcel_prof),
+(@usr_diego_morais, @usr_fernando_leonid),
+(@usr_diego_morais, @usr_yuri_komuta),
+(@usr_diego_morais, @usr_celso_furtado),
+(@usr_diego_morais, @usr_wendel_santos),
+(@usr_diego_morais, @usr_luiz_antonia),
+(@usr_diego_morais, @usr_joao_cozinha),
+(@usr_joao_cozinha, @usr_marcel_prof),
+(@usr_joao_cozinha, @usr_fernando_leonid),
+(@usr_joao_cozinha, @usr_yuri_komuta),
+(@usr_joao_cozinha, @usr_celso_furtado),
+(@usr_joao_cozinha, @usr_wendel_santos),
+(@usr_joao_cozinha, @usr_luiz_antonia),
+(@usr_joao_cozinha, @usr_diego_morais);
